@@ -12,6 +12,27 @@ function countWords(line: string): number {
   return line.split(/\s+/).filter((word) => word.length > 0).length;
 }
 
+function assertSingleSentence(line: string): void {
+  const stops = line.split(".").filter((part) => part.trim().length > 0);
+  if (stops.length !== 1) {
+    throw new Error("the joke must land in exactly one sentence");
+  }
+}
+
+function assertNoDoubleSpaces(line: string): void {
+  if (line.includes("  ")) {
+    throw new Error("double spaces waste characters the brief counts");
+  }
+}
+
+function assertAscii(line: string): void {
+  for (const ch of line) {
+    if (ch.charCodeAt(0) > 127) {
+      throw new Error("keep the line plain ASCII so every judge reads it the same");
+    }
+  }
+}
+
 function describeLine(line: string): string {
   const words = countWords(line);
   return `${line.length} chars, ${words} words, one line, ends with a period`;
@@ -38,6 +59,9 @@ function validateLine(line: string): void {
 function main(): void {
   const line = getLine();
   validateLine(line);
+  assertSingleSentence(line);
+  assertNoDoubleSpaces(line);
+  assertAscii(line);
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "out";
   mkdirSync(outDir, { recursive: true });
   const outPath = join(outDir, "entry.txt");
