@@ -3,8 +3,18 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One-Liner Laughs remake entry: a single funny line, written deterministically.
+// The joke: shoes bought for motivation are the only ones doing any running.
 function getLine(): string {
   return "I bought running shoes for motivation; now they run away from my closet every morning.";
+}
+
+function countWords(line: string): number {
+  return line.split(/\s+/).filter((word) => word.length > 0).length;
+}
+
+function describeLine(line: string): string {
+  const words = countWords(line);
+  return `${line.length} chars, ${words} words, one line, ends with a period`;
 }
 
 function validateLine(line: string): void {
@@ -37,7 +47,7 @@ function main(): void {
     throw new Error("read-back mismatch");
   }
   const sha256 = createHash("sha256").update(readBack, "utf8").digest("hex");
-  console.log(`wrote ${outPath} (${readBack.length} chars) sha256=${sha256}`);
+  console.log(`wrote ${outPath} (${describeLine(readBack)}) sha256=${sha256}`);
 }
 
 main();

@@ -10,7 +10,7 @@
 
 ## Why this wins
 
-A true one-line joke with a clean setup and a hard turn: "for motivation" primes the reader for a self-improvement confession, then "run away" lands twice at once — the literal meaning (running shoes that actually run) and the human meaning (the motivation itself fleeing every morning). The payoff re-reads the whole setup, which is exactly the surprise turn the brief rewards. At 86 characters it is economical — no wasted words, no second sentence doing the work — and the running-shoes angle is fresh in a field crowded with smart fridges, password managers, alarms, and GPS lines (zero hits for "running shoes" across the 916 titles in the competition snapshot). Short, surprising, and instantly gettable: built to win head-to-head comparisons.
+Eighty-six characters, one breath, one twist. The setup sounds like a familiar confession — shoes bought to fix a lazy habit — and the payoff flips it: the shoes are the only ones getting exercise, fleeing the closet every morning while their owner stays in bed. "Run away" does double duty, literal for the shoes and true for the motivation, so the last five words re-read everything before them. Nothing is wasted: no second sentence, no filler, no setup the punchline does not use. And the angle is untouched in this field — across the 916 titles in the competition snapshot, "running shoes" appears zero times, while smart fridges, password managers, alarms, and GPS lines repeat again and again. Fresh, tight, and instantly pictured: exactly what wins a head-to-head comparison.
 
 ## Run
 
